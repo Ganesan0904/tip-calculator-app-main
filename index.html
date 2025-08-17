@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <link
+      rel="apple-touch-icon"
+      sizes="180x180"
+      href="./images/favicon_io/apple-touch-icon.png"
+    />
+    <link
+      rel="icon"
+      type="image/png"
+      sizes="32x32"
+      href="./images/favicon_io/favicon-32x32.png"
+    />
+    <link
+      rel="icon"
+      type="image/png"
+      sizes="16x16"
+      href="./images/favicon_io/favicon-16x16.png"
+    />
+    <link rel="manifest" href="./images/favicon_io/site.webmanifest" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Rubik:wght@300;400;500&family=Space+Mono:wght@400;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" type="text/css" href="css/style.css" />
+
+    <script defer src="js/script.js"></script>
+
+    <title>Splitter App</title>
+  </head>
+  <body>
+    <div class="container">
+      <img
+        src="./images/logo.svg"
+        alt=""
+        aria-hidden="true"
+        class="calc__logo"
+      />
+
+      <main class="calc">
+        <div class="calc__input-container">
+          <form action="#" class="calc__form calc__form--bill">
+            <div class="calc__form-texts">
+              <label for="bill" class="calc__heading">Bill</label>
+              <p class="calc__error-text js-error-text"></p>
+            </div>
+
+            <input
+              type="text"
+              name="bill"
+              placeholder="0"
+              maxlength="7"
+              autocomplete="off"
+              id="bill"
+              class="calc__input js-input"
+              required
+            />
+          </form>
+
+          <div class="calc__tips">
+            <div class="calc__form-texts">
+              <p class="calc__heading">Select Tip %</p>
+            </div>
+
+            <ul class="calc__list">
+              <li class="calc__item">
+                <button class="calc__btn js-btn" type="button" value="5">
+                  5%
+                </button>
+              </li>
+              <li class="calc__item">
+                <button class="calc__btn js-btn" type="button" value="10">
+                  10%
+                </button>
+              </li>
+              <li class="calc__item">
+                <button class="calc__btn js-btn" type="button" value="15">
+                  15%
+                </button>
+              </li>
+              <li class="calc__item">
+                <button class="calc__btn js-btn" type="button" value="25">
+                  25%
+                </button>
+              </li>
+              <li class="calc__item">
+                <button class="calc__btn js-btn" type="button" value="50">
+                  50%
+                </button>
+              </li>
+              <li>
+                <form action="#" class="calc__form">
+                  <input
+                    type="text"
+                    name="custom"
+                    placeholder="Custom"
+                    autocomplete="off"
+                    id="custom"
+                    class="
+                      calc__input calc__input--custom
+                      js-input js-input--custom
+                    "
+                    required
+                  />
+                </form>
+              </li>
+            </ul>
+          </div>
+
+          <form action="#" class="calc__form calc__form--nop">
+            <div class="calc__form-texts">
+              <label for="nop" class="calc__heading"> Number of People </label>
+              <p class="calc__error-text js-error-text"></p>
+            </div>
+
+            <input
+              type="text"
+              name="number of people"
+              placeholder="0"
+              maxlength="3"
+              autocomplete="off"
+              id="nop"
+              class="calc__input js-input"
+              required
+            />
+          </form>
+        </div>
+
+        <div class="calc__output-container">
+          <div class="calc__output-headings">
+            <div class="calc__wrapper">
+              <div class="calc__amount-headings">
+                <p class="calc__heading calc__heading--tip">Tip Amount</p>
+                <p class="calc__heading calc__heading--person">/ person</p>
+              </div>
+              <p class="calc__number js-number">$0.00</p>
+            </div>
+
+            <div class="calc__wrapper">
+              <div class="calc__amount-headings">
+                <p class="calc__heading calc__heading--tip">Total</p>
+                <p class="calc__heading calc__heading--person">/ person</p>
+              </div>
+              <p class="calc__number js-number">$0.00</p>
+            </div>
+          </div>
+
+          <button
+            type="reset"
+            value="Reset"
+            class="calc__reset js-reset"
+            disabled
+          >
+            Reset
+          </button>
+        </div>
+
+        <p class="input-aria-live sr-only" aria-live="polite"></p>
+      </main>
+    </div>
+
+    <div class="modal__bg js-modal">
+      <div class="modal js-modal">
+        <button
+          type="button"
+          class="modal__close-btn js-close"
+          aria-label="close"
+        >
+          <img
+            src="./images/icon-close-modal.svg"
+            alt=""
+            aria-hidden="true"
+            class="modal__close-img"
+          />
+        </button>
+
+        <h2 class="modal__heading modal__heading--secondary">
+          How to add the app to home screen
+        </h2>
+
+        <div class="modal__wrapper">
+          <h3 class="modal__heading modal__heading--tertiary">iOS</h3>
+          <ol class="modal__list">
+            <li class="modal__item">
+              Tap the Share button on the bottom of the page. It looks like a
+              square with an arrow pointing out of the top.
+            </li>
+            <li class="modal__item">
+              In the list of options that appear, scroll down and tap on Add to
+              Home Screen. The Add to Home Screen dialog box will appear.
+            </li>
+            <li class="modal__item">
+              Choose a name for the website shortcut on your home screen.
+            </li>
+            <li class="modal__item">
+              Click Add when you're done. Safari will close automatically, and
+              you will be taken to where the icon is located on your iPhone’s or
+              iPad's home screen.
+            </li>
+            <li class="modal__item">
+              Now just tap the new "app" or shortcut on your home screen, and it
+              will open the website in its own navigation window, independent of
+              what you have open in Safari.
+            </li>
+          </ol>
+        </div>
+
+        <div class="modal__wrapper">
+          <h3 class="modal__heading modal__heading--tertiary">Android</h3>
+          <ol class="modal__list">
+            <li class="modal__item">
+              Tap the menu icon (3 dots in upper right-hand corner) and tap Add
+              to home screen.
+            </li>
+            <li class="modal__item">
+              Choose a name for the website shortcut, then Chrome will add it to
+              your home screen.
+            </li>
+          </ol>
+        </div>
+      </div>
+    </div>
+
+    
+  </body>
+</html>
